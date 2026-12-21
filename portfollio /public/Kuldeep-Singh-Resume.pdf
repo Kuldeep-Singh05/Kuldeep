@@ -1,0 +1,63 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 648 >>
+stream
+BT
+/F1 12 Tf
+50 760 Td
+16 TL
+(Kuldeep Singh) Tj
+T*
+(Frontend Developer) Tj
+T*
+(HTML5 | CSS3 | JavaScript | React.js | Tailwind CSS) Tj
+T*
+() Tj
+T*
+(Profile) Tj
+T*
+(Frontend developer focused on modern, responsive, and interactive web experiences.) Tj
+T*
+() Tj
+T*
+(Projects) Tj
+T*
+(Rento X - Car rental website with booking interface. HTML, CSS, JavaScript.) Tj
+T*
+(RedX Ecommerce - Ecommerce website with product browsing. HTML, CSS, JavaScript.) Tj
+T*
+(Starbucks Website Clone - Coffee brand website clone. HTML, CSS, JavaScript.) Tj
+T*
+() Tj
+T*
+(Note) Tj
+T*
+(Replace this starter file with your full resume: public/Kuldeep-Singh-Resume.pdf) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000940 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1010
+%%EOF
